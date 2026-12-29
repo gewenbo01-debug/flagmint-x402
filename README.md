@@ -1,5 +1,7 @@
 # FlagMint x402 · Zero-DB Signed Feature Flags & Sticky Rollout Engine
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-flagmint-x402-fb3a6be2/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-flagmint-x402-fb3a6be2)
+
 Replace $120/mo LaunchDarkly & $45-$99/mo Flagsmith plans with sub-0.2ms SHA-256 sticky bucketing, Ed25519-signed `FM1` flag bundles, and a 10-rule CI stale-flag hygiene gate. Zero external dependencies.
 
 ## Links
