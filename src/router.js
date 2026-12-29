@@ -390,7 +390,12 @@ export async function routeRequest(req, res) {
           method: "GET",
           name: "FlagMint Fixtures & TCO Benchmark",
           queryParams: { scenario: "all" },
-          outputExample: generateFlagFixtures(),
+          outputExample: {
+            ok: true,
+            fixturesCount: 3,
+            sampleVerdict: "BLOCK",
+            tcoAnnualSavingsUsd: 1440,
+          },
         },
         runner: async () => generateFlagFixtures(),
       });
