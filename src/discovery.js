@@ -310,6 +310,15 @@ export function buildOpenApiSpec(baseUrl = CANONICAL_URL) {
         get: {
           operationId: "getFlagFixtures",
           summary: "Calibrated feature flag fixtures & LaunchDarkly TCO benchmark ($0.002 Base USDC)",
+          parameters: [
+            {
+              name: "scenario",
+              in: "query",
+              required: false,
+              schema: { type: "string", default: "all" },
+              description: "Fixture scenario key or 'all'",
+            },
+          ],
           "x-payment-info": {
             protocols: ["x402"],
             pricingMode: "fixed",
