@@ -1,0 +1,31 @@
+{
+  "name": "flagmint-x402",
+  "version": "1.0.0",
+  "description": "Zero-database Ed25519 signed feature flag & SHA-256 sticky rollout engine, LaunchDarkly/Flagsmith TCO calculator & 10-rule flag hygiene firewall via x402 ($0.002 Base USDC), Streamable HTTP MCP & CLI.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "flagmint-x402": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "feature-flags",
+    "gradual-rollout",
+    "ed25519",
+    "launchdarkly-alternative",
+    "flagsmith-alternative",
+    "canary-release",
+    "ai-agent-tools",
+    "mcp",
+    "x402",
+    "base-usdc"
+  ],
+  "author": "GeWenbo (gewenbo.eth)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}

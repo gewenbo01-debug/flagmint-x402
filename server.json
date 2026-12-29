@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gewenbo01-debug/flagmint-x402",
+  "description": "Zero-DB Ed25519 signed feature flag & sticky rollout engine, LaunchDarkly TCO calculator & 10-rule flag hygiene audit.",
+  "repository": {
+    "url": "https://github.com/gewenbo01-debug/flagmint-x402",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://flagmint.psyverse.fun/mcp"
+    }
+  ]
+}
